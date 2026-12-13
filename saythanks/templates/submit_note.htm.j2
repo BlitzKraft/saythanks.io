@@ -17,7 +17,7 @@
 <h4>Send a <strong class="green">Thank You</strong> note to <strong>{{ user }}</strong>{{ topic }}!</h4>
 
 <form id="thankyou-note-form" class="form-horizontal"
-      action="./{{ user|urlencode }}/submit{{ '/' ~ topic if topic else '' }}"
+      action="{{ url_for('submit_note', inbox_id=user, topic=topic|replace(' about ', '', 1) if topic else None) }}"
       method="post">
 <div class="form-row">
   <label class="font-style-label" for="fontstyle">Font Style:</label>
