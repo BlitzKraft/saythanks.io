@@ -56,3 +56,4 @@ The author can then enjoy a nice inbox (ideally) filled with very small, thought
 ## Initial Setup for Development
 
 - Refer to [docs](/docs/README.md)
+- [Run the optional Android and iOS browser checks](docs/mobile-testing.md)
